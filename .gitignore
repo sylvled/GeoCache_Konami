@@ -1,0 +1,44 @@
+# Arduino
+*.hex
+*.eep
+*.elf
+*.map
+
+# Build artifacts
+build/
+*.o
+*.a
+
+# ESP32 specific
+.pioenvs
+.piolibdeps
+.clang_complete
+.gcc-flags.json
+*.bin
+
+# Credentials (NE PAS COMMIT!)
+credentials.h
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+*.backup
+*~
+*.bak
+
+# Logs
+*.log
+
+# SPIFFS data (local only)
+data/local_*
+
+# Documentation temporaire
+docs/temp/
